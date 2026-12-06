@@ -1,0 +1,96 @@
+{
+  "imported": 10,
+  "skipped": 0,
+  "items": [
+    {
+      "id": "txn_996480057d3adf40",
+      "description": "Monthly Tech Salary",
+      "amount": 95000,
+      "currency": "INR",
+      "amountBase": 95000,
+      "type": "INCOME",
+      "category": "Salary"
+    },
+    {
+      "id": "txn_17a8679c887d4927",
+      "description": "Apartment Rent Payment",
+      "amount": 22000,
+      "currency": "INR",
+      "amountBase": 22000,
+      "type": "EXPENSE",
+      "category": "Housing"
+    },
+    {
+      "id": "txn_35c32bdc045655d0",
+      "description": "Swiggy Dinner Biryani",
+      "amount": 540,
+      "currency": "INR",
+      "amountBase": 540,
+      "type": "EXPENSE",
+      "category": "Food"
+    },
+    {
+      "id": "txn_6e0b7b93613b1f55",
+      "description": "Uber Airport Cab",
+      "amount": 680,
+      "currency": "INR",
+      "amountBase": 680,
+      "type": "EXPENSE",
+      "category": "Transport"
+    },
+    {
+      "id": "txn_590ce6d7ef9ec9a9",
+      "description": "Amazon Mechanical Keyboard",
+      "amount": 3200,
+      "currency": "INR",
+      "amountBase": 3200,
+      "type": "EXPENSE",
+      "category": "Shopping"
+    },
+    {
+      "id": "txn_f3384f88a3c89bc6",
+      "description": "OpenAI Cloud Hosting",
+      "amount": 20,
+      "currency": "USD",
+      "amountBase": 1670,
+      "type": "EXPENSE",
+      "category": "Utilities"
+    },
+    {
+      "id": "txn_3bfa9789084162f1",
+      "description": "Netflix Premium Plan",
+      "amount": 649,
+      "currency": "INR",
+      "amountBase": 649,
+      "type": "EXPENSE",
+      "category": "Entertainment"
+    },
+    {
+      "id": "txn_5703569157526b68",
+      "description": "Apollo Pharmacy Vitamins",
+      "amount": 420,
+      "currency": "INR",
+      "amountBase": 420,
+      "type": "EXPENSE",
+      "category": "Health"
+    },
+    {
+      "id": "txn_c27a17efdfda6b07",
+      "description": "Freelance UI Consulting Payout",
+      "amount": 150,
+      "currency": "EUR",
+      "amountBase": 13614.13,
+      "type": "INCOME",
+      "category": "Freelance"
+    },
+    {
+      "id": "txn_8635a3645c719bf0",
+      "description": "Blue Tokai Bistro Lunch",
+      "amount": 950,
+      "currency": "INR",
+      "amountBase": 950,
+      "type": "EXPENSE",
+      "category": "Food"
+    }
+  ]
+}

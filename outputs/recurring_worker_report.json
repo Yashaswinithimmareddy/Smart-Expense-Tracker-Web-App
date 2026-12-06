@@ -1,0 +1,20 @@
+{
+  "executedCount": 1,
+  "executedRules": [
+    {
+      "ruleId": "rec_43f7ca2f501905e6",
+      "transactionId": "txn_d4260904d89d0fe5",
+      "description": "Fiber Broadband Plan",
+      "amountBase": 1499
+    }
+  ],
+  "alertsCreated": [
+    {
+      "budgetId": "bdg_6ec415097388f25f",
+      "category": "Food",
+      "burnPct": 89.4,
+      "spentBase": 3577.5,
+      "limitBase": 4000
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "health": {
+    "status": "ok",
+    "service": "smart-expense-tracker-local"
+  },
+  "rates": {
+    "base": "USD",
+    "rates": {
+      "USD": 1,
+      "INR": 83.5,
+      "EUR": 0.92,
+      "GBP": 0.79,
+      "JPY": 151.2,
+      "AED": 3.67,
+      "SGD": 1.34,
+      "CAD": 1.39,
+      "AUD": 1.53
+    }
+  },
+  "register": {
+    "status": 201,
+    "user": {
+      "id": "usr_84aca9fcdfe988ca",
+      "email": "aarav@expensetracker.dev",
+      "name": "Aarav Sharma",
+      "currency": "INR"
+    },
+    "tokenIssued": true
+  },
+  "login": {
+    "status": 200,
+    "user": {
+      "id": "usr_84aca9fcdfe988ca",
+      "email": "aarav@expensetracker.dev",
+      "name": "Aarav Sharma",
+      "currency": "INR"
+    }
+  },
+  "categories": [
+    {
+      "id": "cat_9ed4850d450a0f21",
+      "name": "Entertainment",
+      "type": "EXPENSE",
+      "icon": "film",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_128014b2ba61bdc1",
+      "name": "Food",
+      "type": "EXPENSE",
+      "icon": "utensils",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_96a7e90b7f4b657f",
+      "name": "Health",
+      "type": "EXPENSE",
+      "icon": "heart",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_90825ec70284e481",
+      "name": "Housing",
+      "type": "EXPENSE",
+      "icon": "home",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_df8c9b8bab1d49c6",
+      "name": "Shopping",
+      "type": "EXPENSE",
+      "icon": "shopping-bag",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_245a33be4bc5708e",
+      "name": "Transport",
+      "type": "EXPENSE",
+      "icon": "car",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_f2771e2805d239ff",
+      "name": "Utilities",
+      "type": "EXPENSE",
+      "icon": "zap",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_0ce722b8e567af3b",
+      "name": "Freelance",
+      "type": "INCOME",
+      "icon": "laptop",
+      "userId": "usr_84aca9fcdfe988ca"
+    },
+    {
+      "id": "cat_95b67fb158bb8c0d",
+      "name": "Salary",
+      "type": "INCOME",
+      "icon": "briefcase",
+      "userId": "usr_84aca9fcdfe988ca"
+    }
+  ],
+  "manualTransactionUsd": {
+    "id": "txn_34a68e13ec9bfd6f",
+    "userId": "usr_84aca9fcdfe988ca",
+    "amount": 25,
+    "currency": "USD",
+    "amountBase": 2087.5,
+    "type": "EXPENSE",
+    "description": "Starbucks Coffee & Bagel",
+    "categoryId": "cat_128014b2ba61bdc1",
+    "date": "2026-12-06T00:00:00.000Z",
+    "source": "manual",
+    "recurringId": null,
+    "createdAt": "2026-12-06T09:04:22.841Z",
+    "catName": "Food",
+    "category": {
+      "id": "cat_128014b2ba61bdc1",
+      "name": "Food"
+    },
+    "autoCategorized": {
+      "category": "Food",
+      "type": "EXPENSE",
+      "confidence": 0.95,
+      "method": "keyword-rule"
+    }
+  },
+  "createdBudget": {
+    "id": "bdg_6ec415097388f25f",
+    "userId": "usr_84aca9fcdfe988ca",
+    "categoryId": "cat_128014b2ba61bdc1",
+    "period": "monthly",
+    "amount": 4000,
+    "currency": "INR",
+    "startOn": "2026-12-06T00:00:00.000Z",
+    "createdAt": "2026-12-06T09:04:22.939Z"
+  },
+  "transactionsList": {
+    "items": [
+      {
+        "id": "txn_8635a3645c719bf0",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 950,
+        "currency": "INR",
+        "amountBase": 950,
+        "type": "EXPENSE",
+        "description": "Blue Tokai Bistro Lunch",
+        "categoryId": "cat_128014b2ba61bdc1",
+        "category": {
+          "id": "cat_128014b2ba61bdc1",
+          "name": "Food",
+          "type": "EXPENSE",
+          "icon": "utensils"
+        },
+        "date": "2026-12-06T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.915Z"
+      },
+      {
+        "id": "txn_34a68e13ec9bfd6f",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 25,
+        "currency": "USD",
+        "amountBase": 2087.5,
+        "type": "EXPENSE",
+        "description": "Starbucks Coffee & Bagel",
+        "categoryId": "cat_128014b2ba61bdc1",
+        "category": {
+          "id": "cat_128014b2ba61bdc1",
+          "name": "Food",
+          "type": "EXPENSE",
+          "icon": "utensils"
+        },
+        "date": "2026-12-06T00:00:00.000Z",
+        "source": "manual",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.841Z"
+      },
+      {
+        "id": "txn_c27a17efdfda6b07",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 150,
+        "currency": "EUR",
+        "amountBase": 13614.13,
+        "type": "INCOME",
+        "description": "Freelance UI Consulting Payout",
+        "categoryId": "cat_0ce722b8e567af3b",
+        "category": {
+          "id": "cat_0ce722b8e567af3b",
+          "name": "Freelance",
+          "type": "INCOME",
+          "icon": "laptop"
+        },
+        "date": "2026-12-05T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.906Z"
+      },
+      {
+        "id": "txn_5703569157526b68",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 420,
+        "currency": "INR",
+        "amountBase": 420,
+        "type": "EXPENSE",
+        "description": "Apollo Pharmacy Vitamins",
+        "categoryId": "cat_96a7e90b7f4b657f",
+        "category": {
+          "id": "cat_96a7e90b7f4b657f",
+          "name": "Health",
+          "type": "EXPENSE",
+          "icon": "heart"
+        },
+        "date": "2026-12-05T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.902Z"
+      },
+      {
+        "id": "txn_3bfa9789084162f1",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 649,
+        "currency": "INR",
+        "amountBase": 649,
+        "type": "EXPENSE",
+        "description": "Netflix Premium Plan",
+        "categoryId": "cat_9ed4850d450a0f21",
+        "category": {
+          "id": "cat_9ed4850d450a0f21",
+          "name": "Entertainment",
+          "type": "EXPENSE",
+          "icon": "film"
+        },
+        "date": "2026-12-04T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.895Z"
+      },
+      {
+        "id": "txn_f3384f88a3c89bc6",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 20,
+        "currency": "USD",
+        "amountBase": 1670,
+        "type": "EXPENSE",
+        "description": "OpenAI Cloud Hosting",
+        "categoryId": "cat_f2771e2805d239ff",
+        "category": {
+          "id": "cat_f2771e2805d239ff",
+          "name": "Utilities",
+          "type": "EXPENSE",
+          "icon": "zap"
+        },
+        "date": "2026-12-04T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.888Z"
+      },
+      {
+        "id": "txn_590ce6d7ef9ec9a9",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 3200,
+        "currency": "INR",
+        "amountBase": 3200,
+        "type": "EXPENSE",
+        "description": "Amazon Mechanical Keyboard",
+        "categoryId": "cat_df8c9b8bab1d49c6",
+        "category": {
+          "id": "cat_df8c9b8bab1d49c6",
+          "name": "Shopping",
+          "type": "EXPENSE",
+          "icon": "shopping-bag"
+        },
+        "date": "2026-12-03T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.884Z"
+      },
+      {
+        "id": "txn_6e0b7b93613b1f55",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 680,
+        "currency": "INR",
+        "amountBase": 680,
+        "type": "EXPENSE",
+        "description": "Uber Airport Cab",
+        "categoryId": "cat_245a33be4bc5708e",
+        "category": {
+          "id": "cat_245a33be4bc5708e",
+          "name": "Transport",
+          "type": "EXPENSE",
+          "icon": "car"
+        },
+        "date": "2026-12-03T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.879Z"
+      },
+      {
+        "id": "txn_35c32bdc045655d0",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 540,
+        "currency": "INR",
+        "amountBase": 540,
+        "type": "EXPENSE",
+        "description": "Swiggy Dinner Biryani",
+        "categoryId": "cat_128014b2ba61bdc1",
+        "category": {
+          "id": "cat_128014b2ba61bdc1",
+          "name": "Food",
+          "type": "EXPENSE",
+          "icon": "utensils"
+        },
+        "date": "2026-12-02T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.871Z"
+      },
+      {
+        "id": "txn_17a8679c887d4927",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 22000,
+        "currency": "INR",
+        "amountBase": 22000,
+        "type": "EXPENSE",
+        "description": "Apartment Rent Payment",
+        "categoryId": "cat_90825ec70284e481",
+        "category": {
+          "id": "cat_90825ec70284e481",
+          "name": "Housing",
+          "type": "EXPENSE",
+          "icon": "home"
+        },
+        "date": "2026-12-02T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.867Z"
+      },
+      {
+        "id": "txn_996480057d3adf40",
+        "userId": "usr_84aca9fcdfe988ca",
+        "amount": 95000,
+        "currency": "INR",
+        "amountBase": 95000,
+        "type": "INCOME",
+        "description": "Monthly Tech Salary",
+        "categoryId": "cat_95b67fb158bb8c0d",
+        "category": {
+          "id": "cat_95b67fb158bb8c0d",
+          "name": "Salary",
+          "type": "INCOME",
+          "icon": "briefcase"
+        },
+        "date": "2026-12-01T00:00:00.000Z",
+        "source": "csv",
+        "recurringId": null,
+        "createdAt": "2026-12-06T09:04:22.862Z"
+      }
+    ],
+    "total": 11,
+    "page": 1,
+    "size": 20,
+    "pages": 1
+  },
+  "createdRecurringRule": {
+    "id": "rec_43f7ca2f501905e6",
+    "userId": "usr_84aca9fcdfe988ca",
+    "pattern": "monthly:1",
+    "amount": 1499,
+    "currency": "INR",
+    "type": "EXPENSE",
+    "categoryId": null,
+    "description": "Fiber Broadband Plan",
+    "nextRun": "2026-12-06T09:03:22.956Z",
+    "active": 1,
+    "createdAt": "2026-12-06T09:04:22.963Z"
+  }
+}

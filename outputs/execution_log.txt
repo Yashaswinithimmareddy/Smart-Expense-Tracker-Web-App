@@ -1,0 +1,6 @@
+[2026-12-06T09:04:22.485Z] Local Smart Expense Tracker API booted on http://127.0.0.1:64331
+[2026-12-06T09:04:22.921Z] CSV import completed: 10 transactions imported.
+[2026-12-06T09:04:22.934Z] OCR stub extracted total 189 INR (Food).
+[2026-12-06T09:04:22.999Z] Recurring worker executed 1 rule(s) and created 1 budget alert(s).
+[2026-12-06T09:04:23.023Z] Summary: Income=108614.13 INR, Spend=33695.5 INR, Net=74918.63 INR, SavingsRate=69%
+[2026-12-06T09:04:23.032Z] E2E verification complete: 14/14 checks passed.

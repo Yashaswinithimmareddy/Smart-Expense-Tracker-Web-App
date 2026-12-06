@@ -1,0 +1,11 @@
+date,description,amount,currency,type
+2026-12-01,Monthly Tech Salary,95000,INR,INCOME
+2026-12-02,Apartment Rent Payment,22000,INR,EXPENSE
+2026-12-02,Swiggy Dinner Biryani,540,INR,EXPENSE
+2026-12-03,Uber Airport Cab,680,INR,EXPENSE
+2026-12-03,Amazon Mechanical Keyboard,3200,INR,EXPENSE
+2026-12-04,OpenAI Cloud Hosting,20,USD,EXPENSE
+2026-12-04,Netflix Premium Plan,649,INR,EXPENSE
+2026-12-05,Apollo Pharmacy Vitamins,420,INR,EXPENSE
+2026-12-05,Freelance UI Consulting Payout,150,EUR,INCOME
+2026-12-06,Blue Tokai Bistro Lunch,950,INR,EXPENSE

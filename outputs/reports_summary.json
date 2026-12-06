@@ -1,0 +1,143 @@
+{
+  "summary": {
+    "period": "monthly",
+    "currency": "INR",
+    "monthIncome": 108614.13,
+    "monthSpend": 33695.5,
+    "net": 74918.63,
+    "savingsRate": 69,
+    "transactionCount": 12
+  },
+  "byCategory": [
+    {
+      "name": "Housing",
+      "value": 22000,
+      "sharePct": 65.3
+    },
+    {
+      "name": "Food",
+      "value": 3577.5,
+      "sharePct": 10.6
+    },
+    {
+      "name": "Shopping",
+      "value": 3200,
+      "sharePct": 9.5
+    },
+    {
+      "name": "Utilities",
+      "value": 1670,
+      "sharePct": 5
+    },
+    {
+      "name": "Uncategorized",
+      "value": 1499,
+      "sharePct": 4.4
+    },
+    {
+      "name": "Transport",
+      "value": 680,
+      "sharePct": 2
+    },
+    {
+      "name": "Entertainment",
+      "value": 649,
+      "sharePct": 1.9
+    },
+    {
+      "name": "Health",
+      "value": 420,
+      "sharePct": 1.2
+    }
+  ],
+  "cashflow": [
+    {
+      "date": "2026-12-01",
+      "income": 95000,
+      "expense": 0,
+      "net": 95000
+    },
+    {
+      "date": "2026-12-02",
+      "income": 0,
+      "expense": 22540,
+      "net": -22540
+    },
+    {
+      "date": "2026-12-03",
+      "income": 0,
+      "expense": 3880,
+      "net": -3880
+    },
+    {
+      "date": "2026-12-04",
+      "income": 0,
+      "expense": 2319,
+      "net": -2319
+    },
+    {
+      "date": "2026-12-05",
+      "income": 13614.13,
+      "expense": 420,
+      "net": 13194.13
+    },
+    {
+      "date": "2026-12-06",
+      "income": 0,
+      "expense": 4536.5,
+      "net": -4536.5
+    }
+  ],
+  "budgetBurn": [
+    {
+      "id": "bdg_6ec415097388f25f",
+      "category": "Food",
+      "period": "monthly",
+      "limit": 4000,
+      "spent": 3577.5,
+      "burnPct": 89.4
+    }
+  ],
+  "budgets": [
+    {
+      "id": "bdg_6ec415097388f25f",
+      "userId": "usr_84aca9fcdfe988ca",
+      "categoryId": "cat_128014b2ba61bdc1",
+      "period": "monthly",
+      "amount": 4000,
+      "currency": "INR",
+      "startOn": "2026-12-06T00:00:00.000Z",
+      "createdAt": "2026-12-06T09:04:22.939Z",
+      "catName": "Food",
+      "category": {
+        "id": "cat_128014b2ba61bdc1",
+        "name": "Food"
+      },
+      "limitBase": 4000,
+      "spentBase": 3577.5,
+      "burnPct": 89.4,
+      "alert": true,
+      "baseCurrency": "INR"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_683581c97002bfd3",
+      "userId": "usr_84aca9fcdfe988ca",
+      "type": "RECURRING_EXECUTED",
+      "title": "Recurring Transaction Posted",
+      "message": "Posted Fiber Broadband Plan (1499 INR).",
+      "read": 0,
+      "createdAt": "2026-12-06T09:04:22.970Z"
+    },
+    {
+      "id": "ntf_225d452d36878b0c",
+      "userId": "usr_84aca9fcdfe988ca",
+      "type": "BUDGET_ALERT",
+      "title": "Budget Alert: Food at 89.4%",
+      "message": "Spent 3577.50 INR of 4000.00 INR monthly Food budget.",
+      "read": 0,
+      "createdAt": "2026-12-06T09:04:22.970Z"
+    }
+  ]
+}

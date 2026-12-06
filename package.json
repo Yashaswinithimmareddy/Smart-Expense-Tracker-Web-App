@@ -1,0 +1,23 @@
+{
+  "name": "smart-expense-tracker-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Expense Tracker Web App — React + Vite + Tailwind, Express + Prisma + PostgreSQL, JWT, Zod, Recharts, PWA, Docker",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=apps/api run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=packages/ui run build && npm --workspace=apps/api run build && npm --workspace=apps/web run build",
+    "test:api": "npm --workspace=apps/api test",
+    "test:web": "npm --workspace=apps/web test",
+    "test:local": "node --test local-runner/tests.mjs",
+    "run:local": "node local-runner/run_e2e.mjs",
+    "serve:local": "node local-runner/server.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

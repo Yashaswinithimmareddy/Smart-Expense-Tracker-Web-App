@@ -1,0 +1,19 @@
+{
+  "filename": "sample_receipt.txt",
+  "engine": "ocr-stub-v1",
+  "lines": [
+    "BLUE TOKAI COFFEE ROASTERS",
+    "Date: 2026-12-06 10:15 AM",
+    "Café Latte - 180.00 INR",
+    "GST (5%) - 9.00 INR",
+    "Total - 189.00 INR",
+    "Paid via UPI"
+  ],
+  "extracted": {
+    "merchant": "BLUE TOKAI COFFEE ROASTERS",
+    "amount": 189,
+    "currency": "INR",
+    "suggestedCategory": "Food",
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,104 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum CategoryType {
+  EXPENSE
+  INCOME
+}
+
+model User {
+  id             String          @id @default(cuid())
+  email          String          @unique
+  password       String
+  name           String?
+  currency       String          @default("INR")
+  createdAt      DateTime        @default(now())
+  txns           Transaction[]
+  budgets        Budget[]
+  categories     Category[]
+  recurringRules RecurringRule[]
+  notifications  Notification[]
+}
+
+model Category {
+  id        String        @id @default(cuid())
+  name      String
+  type      CategoryType
+  icon      String?
+  userId    String
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  txns      Transaction[]
+  budgets   Budget[]
+
+  @@unique([userId, name, type])
+}
+
+model Transaction {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amount      Decimal   @db.Decimal(14, 2)
+  currency    String    @default("INR")
+  amountBase  Decimal   @db.Decimal(14, 2)
+  type        CategoryType @default(EXPENSE)
+  description String?
+  categoryId  String?
+  category    Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  date        DateTime
+  source      String    @default("manual") // manual | csv | ocr | recurring
+  recurringId String?
+  createdAt   DateTime  @default(now())
+
+  @@index([userId, date])
+}
+
+model Budget {
+  id         String    @id @default(cuid())
+  userId     String
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  categoryId String?
+  category   Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  period     String    // monthly | weekly
+  amount     Decimal   @db.Decimal(14, 2)
+  currency   String    @default("INR")
+  startOn    DateTime
+  createdAt  DateTime  @default(now())
+
+  @@index([userId, period])
+}
+
+model RecurringRule {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pattern     String   // e.g. "monthly:1" or "0 9 1 * *" or "weekly:1"
+  amount      Decimal  @db.Decimal(14, 2)
+  currency    String   @default("INR")
+  type        CategoryType @default(EXPENSE)
+  categoryId  String?
+  description String?
+  nextRun     DateTime
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  @@index([active, nextRun])
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      String   // BUDGET_ALERT | RECURRING_EXECUTED
+  title     String
+  message   String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([userId, read])
+}

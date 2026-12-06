@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-06T09:04:23.024Z",
+  "totalChecks": 14,
+  "passedChecks": 14,
+  "failedChecks": 0,
+  "checks": [
+    {
+      "name": "Health endpoint returns ok",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FX rates returned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "User registered with JWT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "User login returns valid JWT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Default categories seeded for user",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "USD transaction converted to INR base",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Auto-categorization assigned Food",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV import imported 10 statement rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "OCR stub extracted receipt lines & total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Transactions pagination returns 11 total items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recurring worker executed due rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Budget burn >80% alert generated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Monthly summary has positive income and spend",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Category breakdown covers multiple categories",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "period": "monthly",
+    "currency": "INR",
+    "monthIncome": 108614.13,
+    "monthSpend": 33695.5,
+    "net": 74918.63,
+    "savingsRate": 69,
+    "transactionCount": 12
+  }
+}
